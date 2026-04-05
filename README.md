@@ -1,6 +1,4 @@
----
 
-```markdown
 # Wireshark Network Analysis & Troubleshooting Project
 
 ## 📌 Overview
